@@ -26,5 +26,3 @@
 - [Csőtörés bemérés és nyomvonal meghatározás](https://ata-csatornabeleles.hu/csotores-bemeres/): Csőtörés bemérés és nyomvonal meghatározás bontás nélkül: megkeressük a hiba helyét, hogy csak egy kis felületet kelljen megnyitni. Kérjen tanácsot.
 - [Csatornabélelés Budapesten](https://ata-csatornabeleles.hu/csatornabeleles-budapest/): Csatornabélelés Budapesten és Pest megyében: régi bérházak és társasházak öntöttvas- és betoncsöveinek felújítása bontás nélkül. Kérjen tanácsot.
 
-## Kapcsolódó
-- [ATA Duguláselhárítás](https://ata-dugulaselharitas.hu/): Non-Stop duguláselhárítás Nyugat-Magyarországon
